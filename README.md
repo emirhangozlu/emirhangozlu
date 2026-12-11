@@ -1,6 +1,6 @@
 ## Merhaba, ben Emirhan 👋
 
-[![E-posta](https://img.shields.io/badge/E--posta-at0mix108391%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:at0mix108391@gmail.com)
+[![E-posta](https://img.shields.io/badge/E--posta-emirhangozlu108%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:emirhangozlu108@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-emirhangozlu-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/emirhangozlu)
 
 ### Hakkımda
