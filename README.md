@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Emirhan Developer Banner" width="100%" />
+</p>
+
 ## Merhaba, ben Emirhan 👋
 
 [![E-posta](https://img.shields.io/badge/E--posta-emirhangozlu108%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:emirhangozlu108@gmail.com)
@@ -15,10 +19,11 @@ Bilgisayar Mühendisliği öğrencisiyim. Temel programlama, nesne yönelimli ya
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### Çalışmalarım & Denemelerim
+<br />
 
-- **[nexus](https://github.com/emirhangozlu/nexus)** — Oyunlar için yapay zeka destekli araçlarla öğrenme ve deneme amaçlı oluşturduğum çoklu oyun bilgi ve build portalı çalışması.
-- **[git-playground](https://github.com/emirhangozlu/git-playground)** — Git komutlarını ve GitHub kullanımını öğrenmek için açtığım deneme deposu.
+<p align="center">
+  <img src="./assets/dev-fun.svg" alt="Kodlama ve Debug Modu" width="100%" />
+</p>
 
 <br />
 
