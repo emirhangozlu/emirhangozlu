@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Emirhan Developer Banner" width="100%" />
-</p>
-
 ## Merhaba, ben Emirhan 👋
 
 [![E-posta](https://img.shields.io/badge/E--posta-emirhangozlu108%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:emirhangozlu108@gmail.com)
@@ -18,12 +14,6 @@ Bilgisayar Mühendisliği öğrencisiyim. Temel programlama, nesne yönelimli ya
 ![SQL (Temel)](https://img.shields.io/badge/SQL_(Temel)-336791?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-<br />
-
-<p align="center">
-  <img src="./assets/dev-fun.svg" alt="Kodlama ve Debug Modu" width="100%" />
-</p>
 
 <br />
 
