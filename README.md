@@ -1,10 +1,8 @@
 ## Merhaba, ben Emirhan Gözlü 👋
 
-[![Portfolyo](https://img.shields.io/badge/Portfolyo-emirhangozlu.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emirhangozlu.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Emirhan%20G%C3%B6zl%C3%BC-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emirhan-gözlü-1291b7388)
 [![E-posta](https://img.shields.io/badge/E--posta-emirhangozlu108%40gmail.com-111318?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:emirhangozlu108@gmail.com)
-
-> 🌐 **Kişisel Web Sitem & Proje Dizinim:** **[https://emirhangozlu.github.io/](https://emirhangozlu.github.io/)**
+[![GitHub](https://img.shields.io/badge/GitHub-emirhangozlu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emirhangozlu)
 
 ### Hakkımda
 
@@ -20,7 +18,6 @@ Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Temel yazılım mühendisli
 
 ### Öne Çıkan Çalışmalarım
 
-- **[emirhangozlu.github.io](https://emirhangozlu.github.io/)** — Minimalist koyu tema kişisel portfolyo ve proje dizinim.
 - **[veri-yapilari-calisma-portali](https://github.com/emirhangozlu/veri-yapilari-calisma-portali)** — Veri Yapıları dersi için konu özetleri, etkileşimli görselleştirmeler ve çözümlü çıkmış sorular ([Canlı Demo](https://emirhangozlu.github.io/veri-yapilari-calisma-portali/)).
 - **[nexus-gaming-portal](https://github.com/emirhangozlu/nexus-gaming-portal)** — Oyunlar için öğrenme ve deneme amaçlı oluşturduğum çoklu oyun bilgi ve build portalı çalışması.
 
